@@ -1,6 +1,6 @@
 # News-Headlines-Dataset-For-Sarcasm-Detection
 
-**Quick Links:** [Dataset Hub & Schema](https://rishabhmisra.github.io/datasets/sarcasm-headlines-dataset/?utm_source=github&utm_medium=sarcasm_dataset_readme) · [Kaggle (65K+ Downloads)](https://www.kaggle.com/datasets/rmisra/news-headlines-dataset-for-sarcasm-detection) · [AI Open Journal Paper](https://doi.org/10.1016/j.aiopen.2023.01.001) · [AI Systems at Scale Newsletter (+ Free 3-Page Reference Pack PDF)](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=sarcasm_dataset_readme)
+**Quick Links:** [Dataset Hub & Schema](https://rishabhmisra.github.io/datasets/sarcasm-headlines-dataset/?utm_source=github&utm_medium=sarcasm_dataset_readme) · [Kaggle (65K+ Downloads)](https://www.kaggle.com/datasets/rmisra/news-headlines-dataset-for-sarcasm-detection) · [Hugging Face Hub](https://huggingface.co/datasets/rishabhmisra/news-headlines-dataset-for-sarcasm-detection) · [AI Open Journal Paper](https://doi.org/10.1016/j.aiopen.2023.01.001) · [AI Systems at Scale Newsletter (+ Free 3-Page Reference Pack PDF)](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=sarcasm_dataset_readme)
 
 Past studies in Sarcasm Detection mostly make use of Twitter datasets collected using hashtag based supervision but such datasets are noisy in terms of labels and language. Furthermore, many tweets are replies to other tweets and detecting sarcasm in these requires the availability of contextual tweets.
 
