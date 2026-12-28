@@ -1,6 +1,6 @@
 # News-Headlines-Dataset-For-Sarcasm-Detection
 
-**Quick Links:** [Dataset Hub & Schema](https://rishabhmisra.github.io/datasets/sarcasm-headlines-dataset/?utm_source=github&utm_medium=sarcasm_dataset_readme) · [Kaggle (65K+ Downloads)](https://www.kaggle.com/datasets/rmisra/news-headlines-dataset-for-sarcasm-detection) · [Hugging Face Hub](https://huggingface.co/datasets/rishabhmisra/news-headlines-dataset-for-sarcasm-detection) · [AI Open Journal Paper](https://doi.org/10.1016/j.aiopen.2023.01.001) · [AI Systems at Scale Newsletter (+ Free 3-Page Reference Pack PDF)](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=sarcasm_dataset_readme)
+**Quick Links:** [Dataset Hub & Schema](https://rishabhmisra.github.io/datasets/sarcasm-headlines-dataset/?utm_source=github&utm_medium=sarcasm_dataset_readme) · [Kaggle (65K+ Downloads)](https://www.kaggle.com/datasets/rmisra/news-headlines-dataset-for-sarcasm-detection) · [Hugging Face Hub](https://huggingface.co/datasets/rishabhmisra/news-headlines-dataset-for-sarcasm-detection) · [AI Open Journal Paper](https://doi.org/10.1016/j.aiopen.2023.01.001) · [AI Systems at Scale Newsletter (+ Free 3-Page Reference Pack PDF)](https://byafterdays.substack.com/?utm_source=github&utm_medium=sarcasm_dataset_readme)
 
 Past studies in Sarcasm Detection mostly make use of Twitter datasets collected using hashtag based supervision but such datasets are noisy in terms of labels and language. Furthermore, many tweets are replies to other tweets and detecting sarcasm in these requires the availability of contextual tweets.
 
@@ -96,6 +96,6 @@ isbn = {978-0-578-83125-1}
 
 Curated by **[Rishabh Misra](https://rishabhmisra.github.io/?utm_source=github&utm_medium=sarcasm_dataset_readme)** (Principal ML Architect at Atlassian · ex-Twitter, Attentive, Amazon · Co-author of [*Sculpting Data for ML*](https://amzn.to/3x83HNG) · [LinkedIn](https://www.linkedin.com/in/rishabhmisra33/) · [X](https://x.com/rishabh_misra_)).
 
-* **AI Systems at Scale (Free Newsletter + 3-Page Reference Pack PDF):** Subscribe at [aisystemsatscale.substack.com](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=sarcasm_dataset_readme) for first-principles deep-dives on AI modeling, foundation models, generative recommenders, evaluation rigor, and production LLM inference.
+* **AI Systems at Scale (Free Newsletter + 3-Page Reference Pack PDF):** Subscribe at [byafterdays.substack.com](https://byafterdays.substack.com/?utm_source=github&utm_medium=sarcasm_dataset_readme) for first-principles deep-dives on AI modeling, foundation models, generative recommenders, evaluation rigor, and production LLM inference.
 * **More Open Benchmarks (204K+ Downloads):** Explore all 5 benchmark datasets at [rishabhmisra.github.io/datasets/sarcasm-headlines-dataset/](https://rishabhmisra.github.io/datasets/sarcasm-headlines-dataset/?utm_source=github&utm_medium=sarcasm_dataset_readme).
 * **Enterprise Advisory, Team Intensives & AI GTM:** [rishabhmisra.github.io/collaborate/](https://rishabhmisra.github.io/collaborate/?ref=github-sarcasm-dataset)
